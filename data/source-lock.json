@@ -1,11 +1,11 @@
 {
   "blackmatrix_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "v2fly_commit": "dfa5b1c2258289bdbee70d06352cca23b9bdac7f",
+  "v2fly_commit": "cca061b259b3da310271813086ec11da7b38ef0d",
   "external_commits": {
     "DDcat2025/adobe-shadowrocket-rules": "985cc6c2303b230584237b85eb20c3ea55f7cb77",
-    "DDcat2025/openai-shadowrocket-rules": "4754df2990057d1c3278d466cf6dbf7f252c9715",
-    "DDcat2025/tencent-shadowrocket-rules": "6e0dcff30868ea8c7ac7582b33837d6185be47df",
-    "DDcat2025/douyin-bytedance-shadowrocket-rules": "41b9b0fffc5190dbe912671d3ad2a4e5a566574e",
+    "DDcat2025/openai-shadowrocket-rules": "0fda599b682b4e5817ac616a0732f0f4de47abea",
+    "DDcat2025/tencent-shadowrocket-rules": "4061d46214471d63febb57f73827d13f043fb4f2",
+    "DDcat2025/douyin-bytedance-shadowrocket-rules": "9fe544b8b52c7b8012995cd30986d908d3ee50e5",
     "DDcat2025/pinterest-shadowrocket-rules": "6b12faf6c45e481f6302e571b8c257d0d529c914"
   },
   "files": [
@@ -827,19 +827,19 @@
     },
     {
       "path": "v2fly/anthropic",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dfa5b1c2258289bdbee70d06352cca23b9bdac7f/data/anthropic",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/cca061b259b3da310271813086ec11da7b38ef0d/data/anthropic",
       "bytes": 494,
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0"
     },
     {
       "path": "v2fly/twitter",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dfa5b1c2258289bdbee70d06352cca23b9bdac7f/data/twitter",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/cca061b259b3da310271813086ec11da7b38ef0d/data/twitter",
       "bytes": 327,
       "sha256": "05fee908ab80f262be5f603b24d3bdaa60aee1005ccc1cec988bab9236061116"
     },
     {
       "path": "v2fly/xai",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dfa5b1c2258289bdbee70d06352cca23b9bdac7f/data/xai",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/cca061b259b3da310271813086ec11da7b38ef0d/data/xai",
       "bytes": 52,
       "sha256": "4c95fc6465d5f135f5d27935e9b44f6fcc82cfaa0eb6bb4e3232c44c5c581628"
     },
@@ -881,21 +881,21 @@
     },
     {
       "path": "external/douyin-bytedance-shadowrocket-rules/ByteDanceCN.list",
-      "url": "https://raw.githubusercontent.com/DDcat2025/douyin-bytedance-shadowrocket-rules/41b9b0fffc5190dbe912671d3ad2a4e5a566574e/rule/Shadowrocket/ByteDanceCN/ByteDanceCN.list",
+      "url": "https://raw.githubusercontent.com/DDcat2025/douyin-bytedance-shadowrocket-rules/9fe544b8b52c7b8012995cd30986d908d3ee50e5/rule/Shadowrocket/ByteDanceCN/ByteDanceCN.list",
       "bytes": 23478,
-      "sha256": "095d34c1a07e8cbece75b98f3da7e5ff3c9ee715db3d5f8adff613433d3c64df"
+      "sha256": "c4ce830790790a5fce8cbbde918a2898dbd9599756a1d7d55d5a899a5d862483"
     },
     {
       "path": "external/openai-shadowrocket-rules/OpenAI.list",
-      "url": "https://raw.githubusercontent.com/DDcat2025/openai-shadowrocket-rules/4754df2990057d1c3278d466cf6dbf7f252c9715/rule/Shadowrocket/OpenAI/OpenAI.list",
+      "url": "https://raw.githubusercontent.com/DDcat2025/openai-shadowrocket-rules/0fda599b682b4e5817ac616a0732f0f4de47abea/rule/Shadowrocket/OpenAI/OpenAI.list",
       "bytes": 2469,
-      "sha256": "f238a9f2f1a1b9d2ee4c2b1e44fd2f0b67d60b06b2f7a0afac635147c2445e60"
+      "sha256": "6eb71a4af35be0694fd96a5dd35dd8c96ac0854b3bb94c330e7215388f6b104a"
     },
     {
       "path": "external/openai-shadowrocket-rules/OpenAI_Precise.list",
-      "url": "https://raw.githubusercontent.com/DDcat2025/openai-shadowrocket-rules/4754df2990057d1c3278d466cf6dbf7f252c9715/rule/Shadowrocket/OpenAI/OpenAI_Precise.list",
+      "url": "https://raw.githubusercontent.com/DDcat2025/openai-shadowrocket-rules/0fda599b682b4e5817ac616a0732f0f4de47abea/rule/Shadowrocket/OpenAI/OpenAI_Precise.list",
       "bytes": 1902,
-      "sha256": "7aa9e857cbb13cbebb005a686dc967c2cfc58fe6316b08dd43cd73c34aeaeb04"
+      "sha256": "e30e37f296e57fe991273536e4fef970617be837404605372d5a9356bedd4cdc"
     },
     {
       "path": "external/pinterest-shadowrocket-rules/Pinterest.list",
@@ -905,9 +905,9 @@
     },
     {
       "path": "external/tencent-shadowrocket-rules/Tencent.list",
-      "url": "https://raw.githubusercontent.com/DDcat2025/tencent-shadowrocket-rules/6e0dcff30868ea8c7ac7582b33837d6185be47df/rule/Shadowrocket/Tencent/Tencent.list",
+      "url": "https://raw.githubusercontent.com/DDcat2025/tencent-shadowrocket-rules/4061d46214471d63febb57f73827d13f043fb4f2/rule/Shadowrocket/Tencent/Tencent.list",
       "bytes": 20710,
-      "sha256": "020bdfd455cd1a6f5138d5ebbbddc5718c62b5546fe068d4a8972ae84cb843f3"
+      "sha256": "e78d53820698c104980f3a8bb18a04ae6dd9bd8236337442676cf8d366d90d3b"
     }
   ]
 }
