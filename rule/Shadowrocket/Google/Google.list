@@ -5,15 +5,19 @@
 # REPO: https://github.com/DDcat2025/shadowrocket-routing-rules
 # SOURCE: data/source-lock.json; official manual supplements in data/custom
 # DEDICATED-SOURCES: data/dedicated-source-lock.json; data/custom/*-dedicated.list
-# RULES-SHA256: cb79bf26d897cb010492b523c54e7c5f65c399b7a2c038b5c923d375e9a9b262
-# TOTAL: 1227
+# RULES-SHA256: 4b38d18cd644553b30935190708d6dbede49a5ed632cafecf17cbd6cc0c5a05c
+# TOTAL: 1235
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
 DOMAIN,accounts.google.com
 DOMAIN,admob-cn.com
 DOMAIN,adservice.google.com
 DOMAIN,ai.google.dev
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,alt1-mtalk.google.com
 DOMAIN,alt2-mtalk.google.com
@@ -27,6 +31,7 @@ DOMAIN,analytics.google.com
 DOMAIN,android.googlesource.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,apis.google.com
 DOMAIN,app-analytics-services.com
 DOMAIN,app-measurement-cn.com
@@ -249,6 +254,7 @@ DOMAIN,update.googleapis.com
 DOMAIN,voice.telephony.goog
 DOMAIN,waa-pa.clients6.google.com
 DOMAIN,wear.googleapis.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,www-google-analytics.l.google.com
 DOMAIN,www-googletagmanager.l.google.com
@@ -301,6 +307,7 @@ DOMAIN-SUFFIX,androidtv.com
 DOMAIN-SUFFIX,angulardart.org
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,api.ai
 DOMAIN-SUFFIX,apigee.com
 DOMAIN-SUFFIX,app-ads-services.com
@@ -505,6 +512,7 @@ DOMAIN-SUFFIX,foofle.com
 DOMAIN-SUFFIX,froogle.com
 DOMAIN-SUFFIX,fuchsia.dev
 DOMAIN-SUFFIX,g-tun.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev

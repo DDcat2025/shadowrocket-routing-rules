@@ -5,8 +5,8 @@
 # REPO: https://github.com/DDcat2025/shadowrocket-routing-rules
 # SOURCE: data/source-lock.json; official manual supplements in data/custom
 # DEDICATED-SOURCES: data/dedicated-source-lock.json; data/custom/*-dedicated.list
-# RULES-SHA256: cb79bf26d897cb010492b523c54e7c5f65c399b7a2c038b5c923d375e9a9b262
-# TOTAL: 1168
+# RULES-SHA256: 4b38d18cd644553b30935190708d6dbede49a5ed632cafecf17cbd6cc0c5a05c
+# TOTAL: 1176
 # Requires the _Keyword.list companion for equivalent coverage.
 .0emm.com
 .1e100.net
@@ -49,6 +49,7 @@
 .angulardart.org
 .antigravity-unleash.goog
 .antigravity.google
+.antigravity.google.com
 .api.ai
 .apigee.com
 .app-ads-services.com
@@ -253,6 +254,7 @@
 .froogle.com
 .fuchsia.dev
 .g-tun.com
+.g.ai
 .g.cn
 .g.co
 .g.dev
@@ -984,7 +986,11 @@
 .zynamics.com
 accounts.google.com
 ai.google.dev
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 alt1-mtalk.google.com
 alt2-mtalk.google.com
@@ -998,6 +1004,7 @@ analytics.google.com
 android.googlesource.com
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 apis.google.com
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
@@ -1167,6 +1174,7 @@ update.googleapis.com
 voice.telephony.goog
 waa-pa.clients6.google.com
 wear.googleapis.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 www-google-analytics.l.google.com
 www-googletagmanager.l.google.com
