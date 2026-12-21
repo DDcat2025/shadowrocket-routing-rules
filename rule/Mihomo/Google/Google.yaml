@@ -5,8 +5,8 @@
 # REPO: https://github.com/DDcat2025/shadowrocket-routing-rules
 # SOURCE: data/source-lock.json; official manual supplements in data/custom
 # DEDICATED-SOURCES: data/dedicated-source-lock.json; data/custom/*-dedicated.list
-# RULES-SHA256: 4b38d18cd644553b30935190708d6dbede49a5ed632cafecf17cbd6cc0c5a05c
-# TOTAL: 1235
+# RULES-SHA256: 09c255da07c690725ace1286795e5adb23145c187664848b26d013a697bfb9d4
+# TOTAL: 1237
 payload:
   - DOMAIN,2mdn-cn.net
   - DOMAIN,2mdn.net
@@ -487,6 +487,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick-cn.net
   - DOMAIN-SUFFIX,doubleclick.cn
   - DOMAIN-SUFFIX,doubleclick.com
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
   - DOMAIN-SUFFIX,doubleclick.net
   - DOMAIN-SUFFIX,drive.google.com
   - DOMAIN-SUFFIX,earth-pa.clients6.google.com
@@ -1072,6 +1073,7 @@ payload:
   - DOMAIN-SUFFIX,xplr.co
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae

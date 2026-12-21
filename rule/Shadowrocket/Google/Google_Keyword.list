@@ -5,5 +5,5 @@
 # REPO: https://github.com/DDcat2025/shadowrocket-routing-rules
 # SOURCE: data/source-lock.json; official manual supplements in data/custom
 # DEDICATED-SOURCES: data/dedicated-source-lock.json; data/custom/*-dedicated.list
-# RULES-SHA256: 4b38d18cd644553b30935190708d6dbede49a5ed632cafecf17cbd6cc0c5a05c
+# RULES-SHA256: 09c255da07c690725ace1286795e5adb23145c187664848b26d013a697bfb9d4
 # TOTAL: 0
